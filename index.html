@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .color>.cd img{
+            width:400px ;
+            height:400px;
+            border-radius: 100%;
+            animation-name: rainbow;
+            animation-duration: 2s;
+            animation-timing-function: linear;
+            position: relative;
+            animation-iteration-count: infinite;
+
+        }
+        @keyframes rainbow{
+            from{
+                transform:rotate(5deg)
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+        
+        .color{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            margin: 220px;
+        }
+    </style>
+</head>
+<body style="background-color: blanchedalmond;">
+    <div class="color">
+        <div class="cd">
+            <img src="https://thumb.ac-illust.com/f9/f9deaf1355d0a8af66f867f214ce1a0e_t.jpeg" alt="disc">
+        </div>
+    </div>
+</body>
+</html>
